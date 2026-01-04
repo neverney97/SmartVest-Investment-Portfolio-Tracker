@@ -4,7 +4,7 @@ import { buildPortfolioTree } from '../utils/dsa/TreeBuilder';
 
 // Comparators for our Heaps
 const maxGainComparator = (a, b) => b.gainPercentage - a.gainPercentage;
-const maxLossComaparator = (a, b) => a.gainPercentage - b.gainPercentage;
+const maxLossComparator = (a, b) => a.gainPercentage - b.gainPercentage;
 
 export const useStore = create((set) => ({
     assets: [],
